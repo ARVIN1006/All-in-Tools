@@ -1,0 +1,17 @@
+# Core dependencies
+flet>=0.21.0
+Pillow>=10.0.0
+pypdf>=3.0.0
+pymupdf>=1.23.0
+
+# Optional dependencies for extended features
+# Image processing
+rembg  # Background removal
+pillow-heif  # HEIC/HEIF support
+cairosvg  # SVG support
+
+# PDF processing
+pdf2docx  # PDF to Word conversion
+
+# System monitoring (optional)
+psutil  # System stats in dashboard
